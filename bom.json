@@ -1,0 +1,41 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-16T23:30:00Z",
+    "component": {
+      "type": "application",
+      "name": "wm-bfsg-ast-remediator",
+      "version": "1.2.6",
+      "description": "Rewrites frontend HTML with five fixed accessibility rules; no audit and no compliance assessment.",
+      "supplier": {
+        "name": "Arnold Wender",
+        "url": [
+          "https://arnoldwender.com"
+        ],
+        "contact": [
+          {
+            "name": "Arnold Wender",
+            "email": "mail@arnoldwender.com"
+          }
+        ]
+      },
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "purl": "pkg:wordpress/wm-bfsg-ast-remediator@1.2.6",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "36a6cfc0103603ad8b0b3e36e40ff88645eaa3c6408a41c23e4a646b19c10088"
+        }
+      ]
+    }
+  },
+  "components": []
+}
